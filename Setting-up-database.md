@@ -10,4 +10,7 @@
 6. dotnet ef database update --startup-project NEWgIT --project NEWgIT.Infrastructure
 7. dotnet tool update --global dotnet-ef --version 6.0.10
 
+//BONUS
+Se relations kør kommando: psql newgitdb  
+
 
