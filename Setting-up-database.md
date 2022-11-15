@@ -20,7 +20,7 @@ dotnet user-secrets set "ConnectionStrings:Newgit" "$CONNECTION_STRING"
 ```bash
 dotnet ef database update --startup-project NEWgIT --project NEWgIT.Infrastructure
 ```
-7. Kør:
+7. Kør hvis tool ikke er up to date:
 ```bash
 dotnet tool update --global dotnet-ef --version 6.0.10
 ```
