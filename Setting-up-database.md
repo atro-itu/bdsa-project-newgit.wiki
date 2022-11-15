@@ -26,6 +26,8 @@ dotnet tool update --global dotnet-ef --version 6.0.10
 ```
 
 //BONUS
-Se relations kør kommando: psql newgitdb  
-
+Se relations kør kommando: 
+```bash
+psql newgitdb  
+```
 
