@@ -3,6 +3,7 @@
 ### MacOS
 
 Download the installer from [the download page](https://dotnet.microsoft.com/en-us/download/dotnet/7.0)
+
 Remember to choose the correct architecture. (M1 -> Arm64, non-Apple -> x64)
 Probably works, I haven't tried :D
 
