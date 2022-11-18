@@ -13,6 +13,6 @@ cd NEWgIT.Core && dotnet user-secrets init
 
 2) Set your PAT as the value of the PAT:Newgit user-secret
 ```bash
-dotnet user-secrets set PAT:Newgit <pat>
+dotnet user-secrets set PAT:Newgit <PAT>
 ```
 where `<PAT>` is replaced by your newly generated Personal Access Token
