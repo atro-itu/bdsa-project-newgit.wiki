@@ -22,7 +22,7 @@ dotnet ef database update --startup-project NEWgIT --project NEWgIT.Infrastructu
 ```
 7. Kør hvis tool ikke er up to date:
 ```bash
-dotnet tool update --global dotnet-ef --version 6.0.10
+dotnet tool update --global dotnet-ef --version 7.0.0
 ```
 
 //BONUS
